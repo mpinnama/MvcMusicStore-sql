@@ -15,6 +15,7 @@ Parameters:
   SubnetIds:
     Type: String
     Description: 'Subnet Ids for the ECS Service'
+    Default: 'subnet-0d59baf1a2e5bd683'
 
   SecurityGroupIds:
     Type: String
@@ -24,6 +25,7 @@ Parameters:
   ContainerImageUri:
     Type: String
     Description: 'Image URI of application container'
+    Default: '326069864579.dkr.ecr.us-east-1.amazonaws.com/awstransform-deploy-images/mvcmusicstore-sql/mvcmusicstore/mvcmusicstore:20251022_115315'
 
   ContainerCpu:
     Type: Number
